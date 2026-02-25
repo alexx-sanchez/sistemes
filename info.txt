@@ -1,0 +1,67 @@
+==========================================
+INFORME DEL SISTEMA
+Generat el: 02/02/2026 18:39:45
+==========================================
+
+---- INFORMACIÓ DEL SISTEMA ----
+Usuari: alex.sanchez.7e8
+Nom de l'equip: HA307-25-CLT-010
+Kernel: 6.8.0-60-generic
+
+Fins aquí l'informe. Adeu siau!
+
+
+==========================================
+INFORME DEL SISTEMA
+Generat el: 02/02/2026 18:40:43
+==========================================
+
+---- DISC I MEMÒRIA ----
+Ús de disc:
+S. fitxers      Mida En ús Lliure  %Ús Muntat a
+tmpfs           3,2G  2,7M   3,2G   1% /run
+/dev/nvme0n1p5   79G   60G    16G  80% /
+tmpfs            16G  144M    16G   1% /dev/shm
+tmpfs           5,0M  4,0K   5,0M   1% /run/lock
+efivarfs        192K  134K    54K  72% /sys/firmware/efi/efivars
+/dev/nvme0n1p1  256M   50M   207M  20% /boot/efi
+tmpfs           3,2G  116K   3,2G   1% /run/user/1667701031
+/dev/nvme0n1p6  260G   48G   199G  20% /dades
+
+Ús de memòria:
+               total        used        free      shared  buff/cache   available
+Mem:            31Gi       2,9Gi        23Gi       179Mi       4,3Gi        27Gi
+Swap:          2,0Gi          0B       2,0Gi
+
+Fins aquí l'informe. Adeu siau!
+
+
+==========================================
+INFORME DEL SISTEMA
+Generat el: 02/02/2026 18:41:01
+==========================================
+
+---- INFORMACIÓ DEL SISTEMA ----
+Usuari: alex.sanchez.7e8
+Nom de l'equip: HA307-25-CLT-010
+Kernel: 6.8.0-60-generic
+
+---- DISC I MEMÒRIA ----
+Ús de disc:
+S. fitxers      Mida En ús Lliure  %Ús Muntat a
+tmpfs           3,2G  2,7M   3,2G   1% /run
+/dev/nvme0n1p5   79G   60G    16G  80% /
+tmpfs            16G  135M    16G   1% /dev/shm
+tmpfs           5,0M  4,0K   5,0M   1% /run/lock
+efivarfs        192K  134K    54K  72% /sys/firmware/efi/efivars
+/dev/nvme0n1p1  256M   50M   207M  20% /boot/efi
+tmpfs           3,2G  116K   3,2G   1% /run/user/1667701031
+/dev/nvme0n1p6  260G   48G   199G  20% /dades
+
+Ús de memòria:
+               total        used        free      shared  buff/cache   available
+Mem:            31Gi       2,8Gi        23Gi       170Mi       4,3Gi        27Gi
+Swap:          2,0Gi          0B       2,0Gi
+
+Fins aquí l'informe. Adeu siau!
+
